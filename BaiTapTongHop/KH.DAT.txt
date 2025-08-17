@@ -1,0 +1,3 @@
+
+10001     Pham Quang Huy                KTX Su Pham         0123456789          Sinh Vien           
+10002     Nguyen Van A                  Ha Noi              0987654321          Ho Gia Dinh         
